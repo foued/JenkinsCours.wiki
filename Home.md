@@ -39,9 +39,11 @@ Jenkins utilise un repertoire workspace propre a lui pour récupere le code sour
 Une fois terminé , il va tou supprimer pour liberer de l'espace.
 
 
+Webhooks ?
+
 
 
 ***************************************Types des jobs******************************
 
-
+Définir les types des jobs
 
